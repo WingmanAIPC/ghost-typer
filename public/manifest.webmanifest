@@ -1,0 +1,13 @@
+{
+  "name": "Ghost Typer",
+  "short_name": "Ghost Typer",
+  "description": "A private journal where your words drift into the clouds and disappear.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c1331",
+  "theme_color": "#0c1331",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/apple-touch-icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
